@@ -1,4 +1,4 @@
-# 💰 Top 100 Cryptocurrencies by Market Cap (CoinGecko API)
+# 💰 Top  Cryptocurrencies (CoinGecko API)
 
 A lightweight web app that lists the **top 100 cryptocurrencies** (by market cap rank) using the **CoinGecko API**.  
 Built with **HTML, CSS, and vanilla JavaScript**, the app supports search, sorting, live price updates, and responsive styling.
